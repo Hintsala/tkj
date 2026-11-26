@@ -1,0 +1,2 @@
+# tkj
+tietokonejärjestelmät kurssi repo
