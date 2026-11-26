@@ -1,4 +1,4 @@
-//Tiitus Hintsala ja Johan Viljamaa, yhdessä toteutettu koodi joten koodiin ei ole erikseen merkattu tekijää
+//Tiitus Hintsala ja Johan Viljamaa, yhdessä toteutettu koodi joten koodiin ei ole erikseen merkattu tekijää joten pisteet jaetaan tasan 3 ja 3
  
 
 #include <stdio.h>
